@@ -9,6 +9,8 @@ const HomeAll = React.lazy(
   () => import("@/pages/Homepage/main/Homepage.Dynamic.all")
 );
 
+const APP01 = React.lazy(() => import("../pages/APP01/main/Page"));
+
 export const BASE = "/template-typescript";
 export const ReDirect = "/homepage-static";
 
@@ -37,5 +39,11 @@ export const routes: AppRoute[] = [
     element: <HomeNAll />,
     label: "Template dynamic",
     Title: "Template dynamic ✅",
+  },
+   {
+    path: `${BASE}/app01`,
+    element: <APP01 />,
+    label: "APP01",
+    Title: "APP01 ✅",
   },
 ];
